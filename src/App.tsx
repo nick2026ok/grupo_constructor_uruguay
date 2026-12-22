@@ -4,6 +4,7 @@ import Services from './components/Services';
 import WhyUs from './components/WhyUs';
 import Process from './components/Process';
 import ContactCTA from './components/ContactCTA';
+import Careers from './components/Careers';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
 
@@ -17,6 +18,7 @@ export default function App() {
         <WhyUs />
         <Process />
         <ContactCTA />
+        <Careers />
       </main>
       <Footer />
       <WhatsAppButton />
