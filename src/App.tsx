@@ -3,6 +3,7 @@ import Hero from './components/Hero';
 import Services from './components/Services';
 import WhyUs from './components/WhyUs';
 import Process from './components/Process';
+import Portfolio from './components/Portfolio';
 import ContactCTA from './components/ContactCTA';
 import Careers from './components/Careers';
 import Footer from './components/Footer';
@@ -17,6 +18,7 @@ export default function App() {
         <Services />
         <WhyUs />
         <Process />
+        <Portfolio />
         <ContactCTA />
         <Careers />
       </main>
