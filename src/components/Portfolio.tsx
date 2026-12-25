@@ -17,7 +17,7 @@ interface ProjectItem {
   isArchive?: boolean;
 }
 
-const WHATSAPP_NUMBER = '59896739576'; // Reemplazar por el número real de WhatsApp (ej: 59899123456)
+const WHATSAPP_NUMBER = '59896739576';
 
 const CATEGORIES: Category[] = [
   'Todos',
@@ -46,7 +46,6 @@ const PROJECTS: ProjectItem[] = [
         alt: 'Render arquitectónico de módulo habitacional 6x4 metros terminado',
         caption: 'Vista exterior de referencia del módulo 6×4 m terminado.',
       },
-      
     ],
   },
   {
@@ -68,7 +67,6 @@ const PROJECTS: ProjectItem[] = [
         alt: 'Fachada terminada de galpón metálico en chapa trapezoidal',
         caption: 'Cerramiento exterior terminado en chapa trapezoidal.',
       },
-      
     ],
   },
   {
@@ -154,10 +152,9 @@ export default function Portfolio() {
   return (
     <section
       id="nuestros-trabajos"
-      className="border-t border-neutral-200 bg-[#f5f6f8] px-5 py-20 text-[#0d0e11]"
+      className="scroll-mt-24 border-t border-neutral-200 bg-[#f5f6f8] px-5 py-20 text-[#0d0e11]"
     >
       <div className="mx-auto max-w-6xl">
-        {/* Encabezado */}
         <div className="max-w-3xl">
           <span className="text-xs font-bold tracking-[0.16em] text-[#eab308] uppercase">
             Portafolio / Obras reales
@@ -171,7 +168,6 @@ export default function Portfolio() {
           </p>
         </div>
 
-        {/* Filtros */}
         <div
           className="mt-8 flex flex-wrap gap-2"
           role="tablist"
@@ -198,7 +194,6 @@ export default function Portfolio() {
           })}
         </div>
 
-        {/* Grilla de tarjetas o estado vacío */}
         {filteredProjects.length === 0 ? (
           <div className="mt-10 rounded-xl border border-dashed border-neutral-300 bg-white px-6 py-14 text-center">
             <p className="text-base font-semibold text-[#0d0e11]">
@@ -216,7 +211,7 @@ export default function Portfolio() {
             </button>
           </div>
         ) : (
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
             {filteredProjects.map((project) => (
               <article
                 key={project.id}
@@ -267,7 +262,6 @@ export default function Portfolio() {
         )}
       </div>
 
-      {/* Modal / Lightbox */}
       {selectedProject && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-[#0d0e11]/85 p-4 backdrop-blur-sm"
@@ -280,7 +274,6 @@ export default function Portfolio() {
             className="relative max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-xl border border-neutral-800 bg-[#141518] text-white shadow-2xl"
             onClick={(event) => event.stopPropagation()}
           >
-            {/* Barra superior */}
             <div className="flex items-start justify-between gap-4 border-b border-neutral-800 px-6 py-4">
               <div>
                 <span className="text-[11px] font-bold tracking-[0.14em] text-[#f5b800] uppercase">
@@ -303,7 +296,6 @@ export default function Portfolio() {
               </button>
             </div>
 
-            {/* Galería */}
             <div className="bg-[#0d0e11]">
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <img
@@ -347,7 +339,6 @@ export default function Portfolio() {
               </p>
             </div>
 
-            {/* Alcance y CTA */}
             <div className="p-6">
               <p className="text-sm leading-relaxed text-neutral-300">
                 {selectedProject.summary}
