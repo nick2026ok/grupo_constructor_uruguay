@@ -4,6 +4,7 @@ import Services from './components/Services';
 import WhyUs from './components/WhyUs';
 import Process from './components/Process';
 import Portfolio from './components/Portfolio';
+import Reviews from './components/Reviews';
 import ContactCTA from './components/ContactCTA';
 import Careers from './components/Careers';
 import Footer from './components/Footer';
@@ -19,6 +20,7 @@ export default function App() {
         <WhyUs />
         <Process />
         <Portfolio />
+        <Reviews />
         <ContactCTA />
         <Careers />
       </main>
